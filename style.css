@@ -8,6 +8,7 @@ body {
     background: url('images/logo.jpg') no-repeat center center fixed;
     background-size: cover;
 
+
     position: relative; /* ensures content stacks on top */
     z-index: 0;
 }
